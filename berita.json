@@ -2,84 +2,104 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "the-verge-53dfa59d77eb",
-      "title": "Almost every great Black Friday deal is still available",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-      "publishedAt": "2026-11-29T00:29:18.000Z",
+      "id": "techcrunch-d562d4f2254f",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-f1d35f122b1b",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+      "publishedAt": "2026-11-29T22:21:43.000Z",
       "source": "The Verge",
       "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "techcrunch-e9aeb9b51e2c",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "id": "techcrunch-ae1e2b094076",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-59bb668ce0f0",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
-      "publishedAt": "2026-11-28T21:15:00.000Z",
+      "id": "the-verge-512e6210ed67",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-112d25bcea38",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-da90e15f9415",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "publishedAt": "2026-11-29T21:01:01.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-08658cab222f",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
+      "publishedAt": "2026-11-29T20:30:00.000Z",
       "source": "The Verge",
       "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "techcrunch-61ee60a9181a",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "id": "techcrunch-7a2c40201f8e",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "publishedAt": "2026-11-29T20:20:12.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-b5847e0c4c28",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
-      "publishedAt": "2026-11-28T20:15:00.000Z",
-      "source": "The Verge",
+      "id": "amanz-b565518fbe6e",
+      "title": "Platform Awanan Tentera Udara Amerika Syarikat Digodam",
+      "url": "https://cms.amanz.my/2026590350/#utm_source=rss&utm_medium=rss&utm_campaign=platform-awanan-tentera-udara-amerika-syarikat-digodam",
+      "summary": "Cloud One, platform setempat untuk keperluan awanan Tentera Udara Amerika Syarikat (USAF) telah digodam menurut laporan Reuters yang memetik beberapa sumber dalaman. Sistem Cloud One menggabungkan perkhidmatan Microsoft, Amazon, Oracle dan Alphabet. Ia digunakan untuk pengurusan data anggota dan gaji, sistem logistik dan penyelenggaraan serta sistem kawalan dan arahan pertahanan udara. Pencerobohan yang dilakukan ha…",
+      "publishedAt": "2026-11-28T12:56:39.000Z",
+      "source": "Amanz",
       "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/07/Data-Godam-scaled.jpg"
     },
     {
-      "id": "the-verge-a64ee33b6f6d",
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
-      "publishedAt": "2026-11-28T20:04:57.000Z",
-      "source": "The Verge",
+      "id": "amanz-db9cdb5c8283",
+      "title": "MySiren Akan Diuji Serentak Di Seluruh Negara Pada Pagi Esok, 29 November – 10.10 Hingga 10.30 Pagi",
+      "url": "https://cms.amanz.my/2026590346/#utm_source=rss&utm_medium=rss&utm_campaign=mysiren-akan-diuji-serentak-di-seluruh-negara-pada-pagi-esok-29-november-10-10-hingga-10-30-pagi",
+      "summary": "Kerajaan kini memaklumkan akan menguji Sistem Amaran Awal Nasional atau turut dikenali dengan nama MySiren secara serentak di seluruh negara pada pagi esok, 29 November 2026.. Ujian ini akan dilakukan antara 10.10 pagi sehingga 10.30 pagi. Melalui ujian ini, ia akan menghantar notifikasi yang akan dipaparkan pada skrin telefon para pengguna. Ia menyokong iPhone 11 […]",
+      "publishedAt": "2026-11-28T08:17:56.000Z",
+      "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-c4b167f7f806",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "publishedAt": "2026-11-28T17:46:47.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-cbbf6c49de6b",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "publishedAt": "2026-11-28T16:43:39.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/11/MySiren-1.jpg"
     },
     {
       "id": "the-hacker-news-98be6a877e81",
@@ -132,16 +152,6 @@
       "image": "https://cms.amanz.my/wp-content/uploads/2026/11/SAP-Singapura.jpg"
     },
     {
-      "id": "amanz-e2753d4d4944",
-      "title": "Saman SKMM Tidak Jejaskan Pelaburan Google Di Malaysia",
-      "url": "https://cms.amanz.my/2026590318/#utm_source=rss&utm_medium=rss&utm_campaign=saman-skmm-tidak-jejaskan-pelaburan-google-di-malaysia",
-      "summary": "Kerajaan menegaskan bahawa pelaburan Google di Malaysia tidak terjejas meskipun syarikat itu berdepan tindakan saman oleh Suruhanjaya Komunikasi dan Multimedia Malaysia (SKMM). Perdana Menteri Datuk Seri Anwar Ibrahim berkata perkara itu dimaklumkan selepas perbincangan dengan Presiden dan Ketua Pegawai Pelaburan Alphabet dan Google, Ruth Porat. Beliau berkata Google juga bersedia bekerjasama dalam menangani isu kan…",
-      "publishedAt": "2026-11-27T14:02:23.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2021/12/Google-Logo-805x453.jpg"
-    },
-    {
       "id": "the-hacker-news-c60eeeaa334b",
       "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
       "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
@@ -170,16 +180,6 @@
       "source": "SoyaCincau",
       "category": "Teknologi",
       "image": "https://soyacincau.com/wp-content/uploads/2026/11/261127-Toyota-HEV-advertorial-150x150.jpg"
-    },
-    {
-      "id": "amanz-37234048a72a",
-      "title": "Anda Kini Boleh Menyemak Tempahan Rembayung Menerusi Akaun Rasmi Threads",
-      "url": "https://cms.amanz.my/2026590307/#utm_source=rss&utm_medium=rss&utm_campaign=anda-kini-boleh-menyemak-slot-tempahan-rembayung-menerusi-akaun-rasmi-threads",
-      "summary": "Fenomena Rembayung terus menjadi perhatian ramai hingga ke hari ini. Kesukaran mendapatkan slot tempahan turut membuka ruang kepada penipuan. Namun, orang ramai boleh mendapatkan maklumat terkini dengan merujuk akaun rasmi Rembayung di Threads. Akaun rasmi tersebut baru dibuka dalam tempoh 24 jam lalu malah disahkan sendiri oleh Khairul Aming selaku pengasas jenama berkenaan. Melalui akaun […]",
-      "publishedAt": "2026-11-27T11:13:09.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/11/Restoran_Rembayung_oleh_Khairul_Aming-scaled.jpg"
     },
     {
       "id": "the-hacker-news-982bfc2fadcb",
