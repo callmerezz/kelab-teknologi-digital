@@ -2,204 +2,204 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "the-verge-a60f7afca1ee",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at […]",
-      "publishedAt": "2026-12-08T00:40:03.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "id": "the-hacker-news-c9cc78adb520",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "publishedAt": "2026-12-09T04:52:38.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
     },
     {
-      "id": "the-verge-4a0c3c20bddc",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",
-      "publishedAt": "2026-12-07T23:51:17.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-429860fc2e75",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
-      "publishedAt": "2026-12-07T23:46:01.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-f4bbeef1469b",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "id": "techcrunch-b7aa5b4a163e",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "publishedAt": "2026-12-08T23:54:44.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-896a64a0686b",
-      "title": "The Verge’s 2026 fitness and wellness gift guide",
-      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're […]",
-      "publishedAt": "2026-12-07T22:04:32.000Z",
+      "id": "techcrunch-eefcbb09ee96",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "techcrunch-6174dbb245d9",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "publishedAt": "2026-12-08T22:54:27.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-4f9b28b0b20d",
+      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
+      "publishedAt": "2026-12-08T22:37:20.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2278635657.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "techcrunch-01c3a848fddf",
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-      "publishedAt": "2026-12-07T21:52:18.000Z",
-      "source": "TechCrunch",
+      "id": "the-verge-d52ecee2b6c8",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "source": "The Verge",
       "category": "Keselamatan Siber",
-      "image": null
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "techcrunch-25e08989eeb4",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "publishedAt": "2026-12-07T21:23:35.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-99aa42efd920",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "id": "techcrunch-760ffeb165cf",
+      "title": "Vevo is shutting down in 2027",
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "publishedAt": "2026-12-08T21:26:35.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-hacker-news-c70e756845d9",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
-      "publishedAt": "2026-12-07T17:50:04.000Z",
+      "id": "the-verge-12ada3f80b49",
+      "title": "Apple’s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+      "publishedAt": "2026-12-08T21:25:51.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-d46ccd141a93",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+      "publishedAt": "2026-12-08T20:34:50.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-hacker-news-32abeb0b4bac",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "publishedAt": "2026-12-08T16:41:03.000Z",
+      "source": "The Hacker News",
+      "category": "Teknologi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
+    },
+    {
+      "id": "the-hacker-news-d49cc446e1bf",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+      "publishedAt": "2026-12-08T13:31:48.000Z",
+      "source": "The Hacker News",
+      "category": "Teknologi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
+    },
+    {
+      "id": "the-hacker-news-cd5ba9f020f6",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+      "publishedAt": "2026-12-08T12:50:20.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
     },
     {
-      "id": "the-hacker-news-940dbabdc7e3",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
-      "publishedAt": "2026-12-07T16:12:42.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg"
-    },
-    {
-      "id": "the-hacker-news-5f3a79a9483b",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "publishedAt": "2026-12-07T13:44:30.000Z",
-      "source": "The Hacker News",
-      "category": "Teknologi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
-    },
-    {
-      "id": "the-hacker-news-38986ea40c4c",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "publishedAt": "2026-12-07T12:56:26.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
-    },
-    {
-      "id": "amanz-960132b28589",
-      "title": "Micron Akan Berhenti Mengeluarkan Memori Untuk Telefon Pintar",
-      "url": "https://cms.amanz.my/2026591031/#utm_source=rss&utm_medium=rss&utm_campaign=micron-akan-berhenti-mengeluarkan-memori-untuk-telefon-pintar",
-      "summary": "Selepas tidak lagi menawarkan storan untuk pengguna di bawah jenama Crucial tahun lalu. Kini mereka semakin hampir untuk tidak lagi menawarkan cip NAND untuk digunakan pada telefon pintar kerana memberikan tumpuan kepada keperluan pusat data. CEO Micron, Sanjay Mehrotra dipetik berkata syarikat telah “hampir keluar sepenuhnya” daripada NAND mudah alih dan kini memberi tumpuan kepada […]",
-      "publishedAt": "2026-12-07T03:50:25.000Z",
+      "id": "amanz-d294c4e10cc8",
+      "title": "SK Hynix Dilaporkan Akan Menghentikan Pengeluaran Memori 24GB Untuk Peranti Pintar",
+      "url": "https://cms.amanz.my/2026591292/#utm_source=rss&utm_medium=rss&utm_campaign=sk-hynix-dilaporkan-akan-menghentikan-pengeluaran-memori-24gb-untuk-peranti-pintar",
+      "summary": "Baru-baru ini kami telah melaporkan bahawa Micron akan meninggalkan pasaran pengeluaran komponen memori untuk peranti pintar pengguna untuk memfokuskan kepada pengeluaran komponen memori untuk perkakasan AI dan juga pusat data. Terkini, ia dilaporkan bahawa SK Hynix, pengeluar komponen memori terbesar di dunia juga dilaporkan akan menghentikan pengeluaran komponen memori LPDDR5X dengan kapasiti 24GB untuk pasaran […]",
+      "publishedAt": "2026-12-08T07:44:13.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2023/06/Micron-UFS-4.0-805x453.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/image-8.png"
     },
     {
-      "id": "soyacincau-bca9e011035e",
-      "title": "Realme 12.12 Sale: Smartphones from RM499, discounts up to 60% on Shopee, Lazada and TikTok Shop",
-      "url": "https://soyacincau.com/2026/12/07/realme-12-12-sale-smartphones-accessories-2026/",
-      "summary": "If you’re looking to get a new smartphone before the end of the year, here’s a sale you won’t want to miss. Realme Malaysia is offering discounts of up to 60% in conjunction with the upcoming 12.12 sale. Available across Shopee, Lazada and TikTok Shop, the smartphone brand is also offering complimentary accessories and free […]",
-      "publishedAt": "2026-12-07T03:47:53.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261207-realme-12-12-2026-sale-2-150x150.jpg"
-    },
-    {
-      "id": "amanz-81ffa7ea1f91",
-      "title": "Jurugambar Imej Latar Belakang Ikonik Windows XP Meninggal Dunia",
-      "url": "https://cms.amanz.my/2026591024/#utm_source=rss&utm_medium=rss&utm_campaign=jurugambar-imej-latar-belakang-ikonik-windows-xp-meninggal-dunia",
-      "summary": "Charles O’Rea, jurugambar yang merakam gambar latar belakang ikonik Windows XP meninggal dunia pada usia 84 tahun disebabkan oleh penyakit kanser. Beliau meninggal dunia pada 17 November tetapi kematian hanya diumumkan kepada umum menerusi San Francisco Chronicle pada Sabtu lalu. Gambar “Bliss” dengan bukit menghijau serta langit biru yang cerah menjadi imej latar belakang Windows […]",
-      "publishedAt": "2026-12-07T03:10:14.000Z",
+      "id": "amanz-bcda67f3b999",
+      "title": "Perbandingan iQOO 16, Honor Magic9 Pro Max dan Xiaomi 18 Pro Max",
+      "url": "https://cms.amanz.my/2026591290/#utm_source=rss&utm_medium=rss&utm_campaign=perbandingan-iqoo-16-honor-magic9-pro-max-dan-xiaomi-18-pro-max",
+      "summary": "iQOO 16 dilancarkan di Malaysia hari ini dengan spesifikasi tahap mercu Snapdragon 8 Elite Extreme Gen 6 dan skrin 165Hz. Ia serasi dibandingkan dengan Honor Magic9 Pro Max dan Xiaomi 18 Pro Max. iQOO 16 Honor Magic9 Pro Max Xiaomi 18 Pro Max 6.85″ AMOLED, 165HzDolby Vision, 10000 nits 6.8″ LTPO OLED, 120HzDolby Vision, 10000 […]",
+      "publishedAt": "2026-12-08T07:02:28.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2011/11/win-xp-01.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Perbandingan-iQOO-16.jpg"
     },
     {
-      "id": "soyacincau-45a7c00185d7",
-      "title": "Samsung SmartPlan: Buy phones, TVs and appliances with 0% instalments and extended protection",
-      "url": "https://soyacincau.com/2026/12/07/samsung-smartplan-buy-devices-with-after-sales-extended-protection-included-monthly-instalments/",
-      "summary": "Samsung Malaysia has introduced Samsung SmartPlan, a new purchase programme which allows consumers to own Samsung devices and home appliances through affordable monthly instalments, bundled with additional after-sales care and maintenance services. With 0% fee instalments of up to 60 months, you can get a Samsung Galaxy smartphone from as low as RM10.91/month, a 55″ […]",
-      "publishedAt": "2026-12-07T03:07:10.000Z",
+      "id": "soyacincau-5bbfcad7ff27",
+      "title": "Malaysia aims to standardise EV battery health reporting to improve transparency and protect resale value",
+      "url": "https://soyacincau.com/2026/12/08/malaysia-standardise-ev-battery-soh-reporting-protect-resale-value/",
+      "summary": "As more electric vehicles (EV) hit Malaysian roads, one of the biggest concerns among consumers is the resale value of EVs, particularly when it comes to the health and lifespan of their batteries. The Malaysian government is looking to address these concerns by encouraging greater transparency in EV battery health reporting, which would allow buyers […]",
+      "publishedAt": "2026-12-08T06:34:52.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261207-samsung-smartplan-hero-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261208-BMW-High-voltage-EV-Battery-150x150.jpg"
     },
     {
-      "id": "amanz-9e3d7f13cf5c",
-      "title": "Samsung Wallet Malaysia Kini Menambah Sokongan Untuk ShopeePay",
-      "url": "https://cms.amanz.my/2026591021/#utm_source=rss&utm_medium=rss&utm_campaign=samsung-wallet-malaysia-kini-menambah-sokongan-untuk-shopeepay",
-      "summary": "Lanjutan pengumuman kerjasama tempoh hari, kini pihak Samsung telah mula menambah sokongan ShopeePay pada Samsung Wallet. Dengan langkah ini, anda boleh menambah akaun ShopeePay anda ke Samsung Wallet, dan seterusnya menggunakan ia dalam melakukan pembayaran. Ciri ShopeePay ini disokong pada bahagian QR, membolehkan pengguna menggunakan Samsung Wallet dalam melakukan bayaran menggunakan QR, dan melakukannya melalui…",
-      "publishedAt": "2026-12-07T01:36:15.000Z",
+      "id": "amanz-eb8daf4e1b21",
+      "title": "IQOO 16 Dan IQOO 16S Dilancarkan Di Malaysia Dengan Harga Bermula RM3099",
+      "url": "https://cms.amanz.my/2026591219/#utm_source=rss&utm_medium=rss&utm_campaign=iqoo-16-dan-iqoo-16s-dilancarkan-di-malaysia-dengan-harga-bermula-rm3099",
+      "summary": "IQOO secara rasmi memperkenalkan iQOO 16 dan iQOO 16S untuk pasaran Malaysia sekali gus meluaskan lagi portfolio telefon premium jenama itu. Kedua-duanya direka untuk memenuhi keperluan pengguna moden yang mengutamakan prestasi, produktiviti dan hiburan dalam satu peranti. IQOO 16 menggunakan skrin AMOLED 6.85″ 2K yang menyokong kadar segar semula sehingga 165Hz, Dolby Vision dan kecerahan […]",
+      "publishedAt": "2026-12-08T05:53:39.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/11/Samsung-Wallet-SPay-1.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/IMG_7981-scaled.jpeg"
     },
     {
-      "id": "soyacincau-e72fe1c26ce6",
-      "title": "Vivo X Fold 6 Malaysia: 200MP ZEISS camera, 6,900mAh battery and Dimensity 9500, now available for RM8,299",
-      "url": "https://soyacincau.com/2026/12/06/vivo-x-fold-6-malaysia-launch-price-specs/",
-      "summary": "Vivo has officially launched its latest flagship foldable smartphone, the Vivo X Fold 6, in Malaysia. The new foldable features a large 8.02-inch inner display, a MediaTek Dimensity 9500 Super Edition chip, a 200MP ZEISS main camera and a massive 6,900mAh battery. Besides flagship hardware, the Vivo X Fold 6 introduces OriginOS 7 Fold with […]",
-      "publishedAt": "2026-12-06T04:48:48.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261206-vivo-x-fold-6-00-150x150.jpg"
-    },
-    {
-      "id": "amanz-96df0ba2809a",
-      "title": "Google Mula Menawarkan Android 18 Beta 1 – Untuk Telefon Pixel",
-      "url": "https://cms.amanz.my/2026591018/#utm_source=rss&utm_medium=rss&utm_campaign=google-mula-menawarkan-android-18-beta-1-untuk-telefon-pixel",
-      "summary": "Google kini bergerak pantas dalam pembangunan sistem operasi Android, dan telah mula menawarkan Android 18 Beta 1 kepada para pengguna peranti Pixel. Dengan pengenalan awal ini juga, ia dilihat kita mungkin dapat menggunakan Android 18 versi stabil akhir pada awal 2027 kelak. Sebelum ini, Android 17 menyaksikan penawaran versi Beta 1 pertama pada bulan Februari […]",
-      "publishedAt": "2026-12-05T16:34:45.000Z",
+      "id": "amanz-6b4e830fe30a",
+      "title": "MyDigital ID Kini Mempunyai Lebih 14.8 Juta Rakyat Berdaftar",
+      "url": "https://cms.amanz.my/2026591260/#utm_source=rss&utm_medium=rss&utm_campaign=mydigital-id-kini-mempunyai-lebih-14-8-juta-rakyat-berdaftar",
+      "summary": "Kini ia dikongsikan, setakat 19 November 2026 lepas, seramai 14.8 juta rakyat Malaysia telah mendaftar MyDigital ID. Bagi yang tidak mengenali akan MyDigital ID, ia merupakan satu identiti yang digunakan untuk mengakses pelbagai perkhidmatan kerajaan, dan turut telah diintegrasikan pada aplikasi pihak swasta, termasuk untuk pendaftaran talian telekomunikasi. Pendaftaran MyDigital ID menggunakan MyKad, sekaligus memb…",
+      "publishedAt": "2026-12-08T05:05:21.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2025/07/Samsung-Galaxy-Z-Fold7-One-UI-8-Android-16-805x453.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2024/07/MyDigitalID-805x453.jpg"
     },
     {
-      "id": "soyacincau-bb4f5e7a6dee",
-      "title": "Oppo Watch 5 Malaysia: Ultra-slim smartwatch with 10-day battery priced from RM599",
-      "url": "https://soyacincau.com/2026/12/05/oppo-watch-5-malaysia-launch-price-specs/",
-      "summary": "The Oppo Watch 5 is now officially available in Malaysia, offering a slim and lightweight smartwatch with a 3,000-nit AMOLED display and up to 10 days of battery life. The new smartwatch also introduces Oppo’s UltraBurn Mode, which provides personalised guidance for fat-burning workouts. Unlike Oppo’s Watch X series, the Oppo Watch 5 runs on […]",
-      "publishedAt": "2026-12-05T11:17:16.000Z",
+      "id": "soyacincau-e69a88c4bb5e",
+      "title": "Perodua QV-E now available in Seychelles for RM111k: Bangladesh coming next",
+      "url": "https://soyacincau.com/2026/12/08/perodua-qve-now-available-in-seychelles-bangladesh-soon/",
+      "summary": "The Perodua QV-E has officially made its way to Seychelles. Distributed by the automaker’s long-time local partner SF Hybrid Motors, the African island nation serves as the first export market for Perodua’s first electric vehicle. SF Hybrid Motors has also highlighted on Facebook that it has delivered the QV-E to two customers within days of […]",
+      "publishedAt": "2026-12-08T04:02:31.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261205-oppo-watch-5-malaysia-05-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261208-perodua-qve-seychelles-01-150x150.jpg"
+    },
+    {
+      "id": "soyacincau-d0c4d9767134",
+      "title": "ChargEV expands EV charging hub at Merdeka 118 with 6 new DC charge points at 118 Mall",
+      "url": "https://soyacincau.com/2026/12/08/chargev-expands-ev-charging-118-mall-dc-charger-merdeka-118/",
+      "summary": "Malaysia’s tallest skyscraper, Merdeka 118, is home to one of the largest EV charging hubs with a total of 32x AC charge points. If you need to charge your EV quicker, ChargEV has just turned on three DC chargers which offers a total of 6x DC charge points. This is the perfect spot to top […]",
+      "publishedAt": "2026-12-08T01:24:10.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261208-menara-118-chargev-dc-charger-B1-PW30-03-150x150.jpg"
+    },
+    {
+      "id": "soyacincau-7ecb61e18d14",
+      "title": "Proton e.MAS nears 40k units in 2026, helps propel the national automaker past the 200k mark",
+      "url": "https://soyacincau.com/2026/12/07/proton-emas-40k-units-nov26/",
+      "summary": "Proton’s electrified sub-brand, Proton e.MAS, has recorded 38,812 year-to-date (YTD) sales as of November 2026. This means that the national automaker’s New Energy Vehicle (NEV) lineup is within reach of the 40,000-unit mark with one month remaining in the year. The performance of the e.MAS range has been one of the contributors to Proton’s broader […]",
+      "publishedAt": "2026-12-07T15:14:56.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/08/proton-emas-charger-tg-malim01-150x150.jpg"
     }
   ]
 }
