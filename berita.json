@@ -2,164 +2,184 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "techcrunch-a5d28ba22ae3",
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "publishedAt": "2026-12-17T01:25:21.000Z",
+      "id": "techcrunch-7746de6878ba",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-cde412459023",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "id": "techcrunch-19a6b5fb8cba",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-7fbfe78b4ab7",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "id": "the-verge-91969b34ea7f",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "publishedAt": "2026-12-17T23:52:44.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-12dee5560a34",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+      "publishedAt": "2026-12-17T23:05:35.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-ddd84a515280",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "publishedAt": "2026-12-17T23:04:20.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-92a3a67a6a2d",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "publishedAt": "2026-12-17T22:55:45.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-7fbfe462cadf",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
-      "publishedAt": "2026-12-16T22:40:04.000Z",
+      "id": "techcrunch-35b54e5f8243",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "publishedAt": "2026-12-17T22:16:36.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-9b3a007e391c",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at […]",
-      "publishedAt": "2026-12-16T20:30:00.000Z",
+      "id": "the-verge-638de0d76194",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+      "publishedAt": "2026-12-17T22:00:03.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "the-verge-0c8696af6c68",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
-      "publishedAt": "2026-12-16T20:21:56.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-7595c0831db1",
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that […]",
-      "publishedAt": "2026-12-16T20:06:29.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-4b8cd3e546b2",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things […]",
-      "publishedAt": "2026-12-16T19:45:40.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&amp;strip=all&amp;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351"
-    },
-    {
-      "id": "the-hacker-news-9899deee36c6",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-      "publishedAt": "2026-12-16T19:26:51.000Z",
+      "id": "the-hacker-news-af1fcb95c075",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "publishedAt": "2026-12-17T19:48:21.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
     },
     {
-      "id": "the-hacker-news-18a8f2f67d7b",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
-      "publishedAt": "2026-12-16T18:49:03.000Z",
+      "id": "the-hacker-news-1a4b4bb3f56f",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "publishedAt": "2026-12-17T18:55:47.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
     },
     {
-      "id": "the-hacker-news-a55e01e3a2a4",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-      "publishedAt": "2026-12-16T17:00:55.000Z",
+      "id": "the-hacker-news-c833047ec987",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "publishedAt": "2026-12-17T14:55:00.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg"
     },
     {
-      "id": "the-hacker-news-af2ba41796a2",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
-      "publishedAt": "2026-12-16T16:56:17.000Z",
+      "id": "the-hacker-news-63680ff5e096",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "publishedAt": "2026-12-17T14:49:19.000Z",
       "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
+      "category": "Teknologi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
     },
     {
-      "id": "amanz-b0bbcd809b8f",
-      "title": "Meta Diarahkan Buka Akses Ejen AI Lain Dalam WhatsApp",
-      "url": "https://cms.amanz.my/2026592406/#utm_source=rss&utm_medium=rss&utm_campaign=meta-diarahkan-buka-akses-ejen-ai-lain-dalam-whatsapp",
-      "summary": "Meta berdepan tekanan hebat di Britain selepas didakwa cuba menjadikan WhatsApp sebagai gelanggang eksklusif buat ejen AI miliknya, Muse. Susulan kontroversi itu, Pihak Berkuasa Persaingan dan Pasaran (CMA) Britain mengarahkan syarikat berkenaan membuka akses kepada perkhidmatan AI lain bagi mengelakkan persaingan pasaran terus dikuasai oleh satu pemain utama. CMA membuka kertas siasatan minggu lalu selepas […]",
-      "publishedAt": "2026-12-16T09:51:47.000Z",
+      "id": "amanz-2cd873b71e9a",
+      "title": "Adobe Kini Membolehkan Anda Mematikan Ciri Janaan AI Pada Photoshop dan Lightroom",
+      "url": "https://cms.amanz.my/2026592443/#utm_source=rss&utm_medium=rss&utm_campaign=adobe-kini-membolehkan-anda-mematikan-ciri-janaan-ai-pada-photoshop-dan-lightroom",
+      "summary": "Adobe kini telah mula memperkenalkan sebuah ciri baharu pada aplikasi Lightroom dan juga Photoshop, yang membolehkan para pengguna untuk mematikan ciri janaan AI pada aplikasi berkenaan. Ciri ini hadir selari dengan pelbagai aduan pengguna menyatakan ketidaksukaan terhadap ciri janaan kecerdasan buatan pada aplikasi kreatif tersebut. Dengan pengenalan kemaskini ini, pengguna boleh ke halaman Settings, dan […]",
+      "publishedAt": "2026-12-17T00:17:55.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Meta-Logo-scaled.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/09/Adobe-scaled.jpg"
     },
     {
-      "id": "amanz-a59132792f36",
-      "title": "Ulasan IQOO 16 – Kali Ini Rasanya Berbeza",
-      "url": "https://cms.amanz.my/2026592194/#utm_source=rss&utm_medium=rss&utm_campaign=ulasan-iqoo-16-kali-ini-rasanya-berbeza",
-      "summary": "Selama ini, IQOO dikenali sebagai jenama yang menggegarkan pasaran dengan peranti berprestasi tinggi pada harga sukar ditandingi. Namun, IQOO 16 hadir dengan harga lebih premium sekali gus mengubah persepsi tersebut. Adakah kenaikan harga ini sepadan dengan penambahbaikan yang ditawarkan atau pengguna sebenarnya mempunyai pilihan yang lebih berbaloi? Inilah ulasan penuh IQOO 16. IQOO 16 Skrin […]",
-      "publishedAt": "2026-12-16T09:45:56.000Z",
-      "source": "Amanz",
+      "id": "soyacincau-bccb24c36fa4",
+      "title": "ChargEV and DC Handal One EV Pass: RM0.99/kWh membership plan from RM19.90 per month",
+      "url": "https://soyacincau.com/2026/12/17/chargev-and-dc-handal-one-ev-pass-membership-plan/",
+      "summary": "If you rely on public EV chargers a lot, here’s an interesting EV charging membership plan that can lower your EV charging cost. ChargEV and DC Handal have jointly introduced One EV Pass, a membership program which lets you enjoy EV charging at flat rate of just RM0.99 per kWh across their EV charging network […]",
+      "publishedAt": "2026-12-16T23:22:58.000Z",
+      "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/iQOO-16-Edited-16-scaled.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261217-chargev-ev-charger-starling-150x150.jpg"
     },
     {
-      "id": "amanz-b7462f3143a9",
-      "title": "Apple Music Selfie Sing Membolehkan Pengguna Rakam Video Sambil Menyanyi",
-      "url": "https://cms.amanz.my/2026592385/#utm_source=rss&utm_medium=rss&utm_campaign=apple-music-selfie-sing-membolehkan-pengguna-rakam-video-sambil-menyanyi",
-      "summary": "Pernah berangan mempunyai video muzik sendiri seperti penyanyi terkenal? Jika ya, Apple mungkin mempunyai sesuatu yang menarik untuk anda. Menerusi Selfie Sing, pengguna boleh merakam diri menyanyikan lagu kegemaran sambil lirik dipaparkan secara langsung pada skrin sekali gus menghasilkan rakaman ala karaoke yang menarik. Pengguna juga boleh melaraskan vokal penyanyi asal serta menggunakan pelbagai penuras […]",
-      "publishedAt": "2026-12-16T08:48:25.000Z",
+      "id": "amanz-f582e128a9ba",
+      "title": "Anugerah TTIA 2026 Menghargai Sejumlah Projek Tempatan – Termasuk Pintaz, LZS, PahangGo",
+      "url": "https://cms.amanz.my/2026592435/#utm_source=rss&utm_medium=rss&utm_campaign=anugerah-ttia-2026-menghargai-sejumlah-projek-tempatan-termasuk-pintaz-lzs-pahanggo",
+      "summary": "Terdapat beberapa anugerah yang menghargai para pembangun dalam arena teknologi dan digital. Salah satunya adalah Top Tech Summit & Innovation Awards 2026, yang dianjurkan dalam menghargai perekabentuk dan mereka yang melakukan inovasi dalam arena teknologi, tidak kira sektor awam atau swasta. Baru-baru ini, anugerah TTIA telah dianjurkan buat kali ke-4, sekaligus memperlihatkan beberapa syarikat dan […]",
+      "publishedAt": "2026-12-16T15:23:25.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Selfie-Sing-4.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/YEP00187-scaled.jpg"
     },
     {
-      "id": "amanz-2f4b06250d94",
-      "title": "Stashes BigPay Kembali Beroperasi, Fungsi Tambah Nilai Masih Bermasalah",
-      "url": "https://cms.amanz.my/2026592378/#utm_source=rss&utm_medium=rss&utm_campaign=stashes-bigpay-kembali-beroperasi-fungsi-tambah-nilai-masih-bermasalah",
-      "summary": "Selepas mengundang pelbagai persoalan dalam kalangan pengguna, BigPay akhirnya memberi kelegaan kepada mereka yang menantikan perkembangan mengenai wang yang tersimpan dalam Stashes. Menerusi notis terkini, BigPay memaklumkan bahawa pengguna kini boleh memindahkan baki dalam Stashes terus ke Wallet utama melalui aplikasi. Selain itu, proses pengeluaran yang sebelum ini memerlukan permohonan menerusi e-mel kini boleh…",
-      "publishedAt": "2026-12-16T08:04:28.000Z",
+      "id": "soyacincau-68f5240ac4a4",
+      "title": "AHTV breaks ground on 330-acre expansion as Proton commits RM5 billion over 5 years",
+      "url": "https://soyacincau.com/2026/12/16/ahtv-330-acre-expansion-proton-rm5b-investment/",
+      "summary": "The Automotive Hi-Tech Valley (AHTV) held its first official groundbreaking ceremony on 15 December, launching a 330-acre industrial expansion to further solidify Tanjong Malim, Perak, as a regional hub for automotive manufacturing, component localisation, and supply chain operations. Developed and managed by AHTV Alliance Sdn Bhd—a joint venture between DRB-HICOM Berhad and Zhejiang Geely Holding […]",
+      "publishedAt": "2026-12-16T13:15:51.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261216-ahtv-groundbreaking01-150x150.jpg"
+    },
+    {
+      "id": "amanz-5cd1c7146528",
+      "title": "Potongan Tol 50% Sempena Krismas Dan Tahun Baharu Cina",
+      "url": "https://cms.amanz.my/2026592427/#utm_source=rss&utm_medium=rss&utm_campaign=potongan-tol-50-pada-23-24-disember-2026-dan-4-5-februari-2027-sempena-dua-musim-perayaan",
+      "summary": "Menjelang musim cuti hujung tahun, kerajaan mengumumkan diskaun tol 50% sempena Hari Krismas 2026 dan Tahun Baharu Cina 2027. Inisiatif itu dijangka membantu mengurangkan beban kos perjalanan orang ramai ketika pulang ke kampung atau melancong bersama keluarga. Bagi mereka yang merancang perjalanan sempena Hari Krismas, diskaun tol 50% akan diberikan pada 23 (Rabu) dan 24 […]",
+      "publishedAt": "2026-12-16T11:05:48.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2025/03/BigPay-805x453.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2022/04/Lebuhraya-Malaysia-805x537.jpeg"
+    },
+    {
+      "id": "amanz-0e41306f37ec",
+      "title": "Hampir Separuh Perbelanjaan Wikipedia Kini Di Perkakasan Kerana Kos Membelinya Melonjak",
+      "url": "https://cms.amanz.my/2026592418/#utm_source=rss&utm_medium=rss&utm_campaign=hampir-separuh-perbelanjaan-wikipedia-kini-di-perkakasan-kerana-kos-membelinya-melonjak",
+      "summary": "Wikimedia Foundation yang menguruskan Wikipedia mendedahkan sebanyak 45% perbelanjaan mereka tahun ini adalah untuk membeli perkakasan disebabkan kos membelinya melonjak mendadak. Tahun ini mereka membelanjakan $13 juta membeli perkakasan sedangkan sebelum ini ia hanya sekitar $4- $5 juta setahun. Kos membeli cip pemproses, RAM dan storan meningkat kerana ia turut diperlukan oleh pusat data. Perkakasan […]",
+      "publishedAt": "2026-12-16T10:42:01.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2019/05/WIkipedia-Logo-805x453.jpg"
     },
     {
       "id": "soyacincau-b7b0f91d2fa4",
@@ -180,26 +200,6 @@
       "source": "SoyaCincau",
       "category": "Keselamatan Siber",
       "image": "https://soyacincau.com/wp-content/uploads/2024/06/240625-boost-bank-boost-ewallet-app-03-150x150.jpg"
-    },
-    {
-      "id": "soyacincau-d0c58b4ba2dd",
-      "title": "Tune Talk upgrades RM28 and RM35 prepaid plans with more data, free accident coverage for motorcyclists",
-      "url": "https://soyacincau.com/2026/12/16/tune-talk-epik-plus-prepaid-28-50-more-data-motorcycle-insurance/",
-      "summary": "Tune Talk has upgraded its Epik+ prepaid plans with more 5G data at no extra cost. Its RM28 prepaid plan now gets double the data from 50GB to 100GB, while its RM35 prepaid plan gets a bump from 200GB to 250GB. On top of that, the telco is also adding complimentary personal accident (PA) insurance […]",
-      "publishedAt": "2026-12-16T06:44:31.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261216-tune-talk-epik-prepaid-150x150.jpg"
-    },
-    {
-      "id": "soyacincau-b48165b76dda",
-      "title": "Apple Music now lets you record and share karaoke videos with Selfie Sing on your iPhone",
-      "url": "https://soyacincau.com/2026/12/16/apple-music-karaoke-video-selfie-sing-iphone/",
-      "summary": "If you love karaoke and sharing videos of yourself singing on social media, Apple has introduced a new feature which lets you do just that directly from the Apple Music app. Called Selfie Sing, the new feature lets you record yourself singing along to your favourite songs using your iPhone’s front-facing camera. However, you’ll need […]",
-      "publishedAt": "2026-12-16T03:32:31.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261216-apple-music-selfie-sing-150x150.jpg"
     }
   ]
 }
